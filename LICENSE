@@ -23,5 +23,5 @@ SOFTWARE.
 ---
 
 The produced npm bundle inlines source from mermaid-js/mermaid (MIT) and its
-transitive dependencies. See https://github.com/mermaid-js/mermaid for their
-license terms.
+transitive dependencies. Their license terms and notices are reproduced in
+dist/THIRD_PARTY_NOTICES.txt.

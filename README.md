@@ -73,6 +73,7 @@ Outputs:
 - `dist/index.mjs`       — minified bundle (the published artifact)
 - `dist/index.unmin.mjs` — unminified for inspection
 - `dist/index.d.ts`      — TypeScript types
+- `dist/THIRD_PARTY_NOTICES.txt` — licenses of the packages inlined into the bundle
 - `dist/index.meta.json` — esbuild metafile (feed it to
   [esbuild analyzer](https://esbuild.github.io/analyze/) for a flame graph)
 
@@ -149,4 +150,6 @@ MERMAID_REF=mermaid@11.17.2 npm run setup
 ## License
 
 MIT — see [LICENSE](./LICENSE). The produced bundle inlines source from
-mermaid-js/mermaid (MIT) and its transitive dependencies.
+mermaid-js/mermaid (MIT) and its transitive dependencies; their licenses and
+notices are in `dist/THIRD_PARTY_NOTICES.txt`, which is generated at build time
+and published with the package.
