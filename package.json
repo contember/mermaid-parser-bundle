@@ -16,6 +16,7 @@
   "files": [
     "dist/index.mjs",
     "dist/index.d.ts",
+    "dist/THIRD_PARTY_NOTICES.txt",
     "README.md",
     "LICENSE"
   ],
@@ -49,7 +50,8 @@
   "scripts": {
     "setup": "scripts/setup-mermaid-src.sh",
     "gen:defaults": "tsx scripts/gen-defaults.mts",
-    "build": "npm run gen:defaults && tsx build-b.ts",
+    "build": "npm run gen:defaults && tsx build-b.ts && npm run gen:notices",
+    "gen:notices": "tsx scripts/gen-notices.mts",
     "build:baseline": "esbuild src/entry-a.ts --bundle --format=esm --platform=browser --main-fields=module,main --conditions=import,module,browser,default --minify --tree-shaking=true --outfile=dist/bundle-a.esbuild.mjs --metafile=dist/bundle-a.esbuild.meta.json --log-level=warning",
     "test": "node test/smoke.mjs",
     "size": "du -sh dist/* 2>/dev/null; echo '---'; ls -lh dist/",

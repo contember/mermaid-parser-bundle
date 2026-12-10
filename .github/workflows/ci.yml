@@ -63,6 +63,7 @@ jobs:
             dist/index.mjs
             dist/index.unmin.mjs
             dist/index.d.ts
+            dist/THIRD_PARTY_NOTICES.txt
           if-no-files-found: error
 
   publish:
